@@ -7,7 +7,7 @@ The first group is used for weighting Issues. Weighting is used to determine pri
 
 The number is the amount of weighting to be added, the +/- is whether this should be added/subtracted from the total, and the description is why the label is added. 
 
-Weighting is generally calculated based on the sum of the label values.
+Weighting is generally calculated based on the sum of the label values. To be clear, this means that higher values equate to higher priority (as opposed to saying 1 is the highest priority, 2 is second, etc).
 
 NOTE: the labels are listed with the +/- second to group them together when assigning the labels (instead of all the "-" at the beginning and the "+" at the end which is how GitHub orders them).
 
