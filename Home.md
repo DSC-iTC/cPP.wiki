@@ -4,5 +4,5 @@ This page has links to other key pages of information.
 
 ## Links
 
-* Projects
-* Labels
+* [Projects](https://github.com/DSC-iTC/cPP/wiki/Projects)
+* [Labels](https://github.com/DSC-iTC/cPP/wiki/Labels)
