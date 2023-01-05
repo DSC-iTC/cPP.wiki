@@ -1,0 +1,23 @@
+* Welcome (back)
+* https://ccusersforum.onlyoffice.com/Products/Files/DocEditor.aspx?fileid=4874335[Discussion of personnel] (over 6 years old)
+** Co-chairs (Shawn Geddis, Apple & Brian Wood, Google)
+** Notes/Records person
+** Liaison (David Martin doesn't seem to be correct at this point)
+** Editors
+** Interpretation Team
+* GitHub use
+** Training can be offered before the next meeting if this is desired
+** Issues
+** Pull Requests
+** Branches
+** Projects
+* Current open work & plans
+** CCDB reported issues
+** atsec reported issues (from current evaluation)
+** Rough plans
+*** Triage the issues reported by atsec that impact the current evaluation and resolve what is necessary to allow evaluation to proceed with TD for v1.0
+*** Move any issues that do not need a TD to the https://github.com/DSC-iTC/cPP/milestone/1[v1.1 update]
+*** Triage CCDB comments and resolve in https://github.com/DSC-iTC/cPP/milestone/1[v1.1 update]
+* Discussion of issues before the Interpretation Team
+** https://github.com/orgs/DSC-iTC/projects/2/views/3[Open issues for the cPP]
+** https://github.com/orgs/DSC-iTC/projects/2/views/4[Open issues for the SD]
