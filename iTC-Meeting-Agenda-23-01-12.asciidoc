@@ -13,7 +13,7 @@
 ** Projects
 * Current open work & plans
 ** CCDB reported issues
-** https://github.com/orgs/DSC-iTC/projects/2/views/1[atsec reported issues] (from current evaluation)
+** atsec reported issues (from current evaluation)
 ** Rough plans
 *** Triage the issues reported by atsec that impact the current evaluation and resolve what is necessary to allow evaluation to proceed with TD for v1.0
 *** Move any issues that do not need a TD to the https://github.com/DSC-iTC/cPP/milestone/1[v1.1 update]
