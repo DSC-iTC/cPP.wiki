@@ -42,6 +42,8 @@ The call then reviewed a few issues that atsec/Apple wanted to review. https://g
 
 The remaining atsec issues are currently thought to be able to be moved to v1.1. Brian proposed that if needed a large "editorial" TD could be created to resolve the errors in the docs. A few errors that are listed as "technical" need extra review to determine if they can be moved to v1.1.
 
+Shawn asked about getting the CCDB to participate in the review of their questions. Brian stated he did not have contact information there, but thought that we could ask NIAP to reach out to the CCDB and relay the information that the issues are in GitHub and the discussions will proceed there (assuming they do not want to try and make the calls).
+
 The iTC needs to review the issues (starting with the atsec set) and assign priority labels as well as provide some proposed changes for the two items that must have a TD.
 
 The call ended at 1:16pm EST.
