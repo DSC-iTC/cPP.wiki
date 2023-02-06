@@ -2,12 +2,11 @@
 ** Issues with proposed TDs
 *** https://github.com/DSC-iTC/cPP/issues/2[FPT_STM.1 proposed change]
 ** atsec issues with possible need for TD (these issues have SFR errors like mis-typed SFRs or outdated ones that were changed later)
-** All atsec issues should be resolved to either need a TD and remain in the Interpretation project or moved to the v1.1 project
+** All atsec issues should be determined to either need a TD and remain in the Interpretation project or moved to the v1.1 project
 *** https://github.com/DSC-iTC/cPP/issues/5
 *** https://github.com/DSC-iTC/cPP/issues/12
 *** https://github.com/DSC-iTC/cPP/issues/13
 *** https://github.com/DSC-iTC/cPP/issues/14
 *** https://github.com/DSC-iTC/cPP/issues/15
-*** Remaining atsec issues should be able to be moved to v1.1
 ** https://github.com/orgs/DSC-iTC/projects/1/views/8[CCDB issues that have been marked (by CCDB) as Interpretation]
 ** https://github.com/orgs/DSC-iTC/projects/1/views/2[CCDB cPP issues marked as +2 priority]
