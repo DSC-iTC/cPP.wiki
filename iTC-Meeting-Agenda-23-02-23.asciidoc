@@ -1,0 +1,8 @@
+* Discussion of issues before the Interpretation Team
+** Issues with proposed TDs
+*** https://github.com/orgs/DSC-iTC/projects/2/views/1[IT Project]
+*** In Progress issues have https://github.com/DSC-iTC/DSC-iTC.github.io/pulls[proposed TDs]
+*** Awaiting Review needs further discussion
+** https://github.com/orgs/DSC-iTC/projects/1/views/8[CCDB issues that have been marked (by CCDB) as Interpretation]
+*** Determine which Issues need to be fixed now as additional TDs
+*** Move remaining Issues to v1.1
