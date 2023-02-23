@@ -1,0 +1,37 @@
+== Agenda
+
+https://github.com/DSC-iTC/cPP/wiki/iTC-Meeting-Agenda-23-02-23
+
+Call started at 12:04pm EST
+
+== Attendees
+
+* Brian Wood
+* Ed Morris
+* Jerry Myers
+* Yi Mao
+
+
+== Record of Decisions
+* none
+
+== Action Items
+* Brian will create a new proposed TD for https://github.com/DSC-iTC/cPP/issues/42[Issue #42]
+* Brian will send out a vote to the IT for the DSC0002 and DSC0004 proposed TDs
+
+== Minutes
+The call started with the https://github.com/orgs/DSC-iTC/projects/2/views/1[Interpretation Team project] to review the current status of the atsec comments.
+
+The first comment reviewed was https://github.com/DSC-iTC/cPP/issues/5[Issue #5] on the ITSEF actions. It was agreed to move this to v1.1 and consider what changes may need to be made. The current text looks to be copied from NIAP PPs and is not found in BSI PPs.
+
+The next review was about the proposed TDs. The first one, https://github.com/DSC-iTC/DSC-iTC.github.io/pull/3[DSC0002] covered the FPT_STM.1. It was agreed this looked fine and would be sent out for a vote. The second one, https://github.com/DSC-iTC/DSC-iTC.github.io/pull/4[DSC0003] was also reviewed and agreed to also be sent out for a vote. These covered the remaining comments submitted by atsec.
+
+The call then moved on to the https://github.com/orgs/DSC-iTC/projects/1/views/8[CCDB interpretation issues].
+
+Brian reviewed https://github.com/DSC-iTC/cPP/issues/59[Issue #59] and https://github.com/DSC-iTC/cPP/issues/77[Issue #77] and both were agreed to be closed without any changes to the SD. The next two topics https://github.com/DSC-iTC/cPP/issues/83[Issue #83] and https://github.com/DSC-iTC/cPP/issues/88[Issue #88] were also closed.
+
+https://github.com/DSC-iTC/cPP/issues/80[Issue #80] and https://github.com/DSC-iTC/cPP/issues/84[Issue #84] were both agreed to be moved to v1.1.
+
+After some discussion, https://github.com/DSC-iTC/cPP/issues/42[Issue #42] will get a proposed TD based on the https://github.com/DSC-iTC/cPP/issues/42#issuecomment-1440270371[proposed comment]. This will be separate as it is in the cPP and not the SD. No edits are needed for the SD for this.
+
+The call ended at 1:06pm EST.
