@@ -1,0 +1,33 @@
+== Agenda
+
+https://github.com/DSC-iTC/cPP/wiki/iTC-Meeting-Agenda-23-03-09
+
+Call started at 12:03pm EST
+
+== Attendees
+
+* Brian Wood
+* Stephan Mueller
+* Jerry Myers
+* Yi Mao
+* Shawn Geddis
+
+
+== Record of Decisions
+* none
+
+== Action Items
+* Brian will publish the TDs tomorrow (Friday)
+
+== Minutes
+The call started with a review of the current TDs. Brian stated that 5 people had voted to approve the TDs for publication (out of 7), so they are approved. He will inform NIAP of the TDs when they are published.
+
+The call then moved to a review of the https://github.com/orgs/DSC-iTC/projects/1/views/8[CCDB issues that have been marked (by CCDB) as Interpretation]. Brian noted that he had added one item to this list before the call and it would be reviewed as well.
+
+Each of the issues were discussed and all were moved to v1.1 (and removed the Interpretation mark). No TDs will be issued for them. https://github.com/DSC-iTC/cPP/issues/54[Issue #54] was closed based on the cPP not needing to perform source code review. The last https://github.com/DSC-iTC/cPP/issues/37[Issue #37] that Brian had added was then discussed. It was decided that this was a misunderstanding of the text based on an additional informational paragraph with the objective. This will be moved to v1.1 as well and that paragraph will be moved (or deleted) in that update.
+
+The call then moved on to a review of the https://github.com/orgs/DSC-iTC/projects/1/views/2[CCDB cPP +2 Issues]. It was agreed that these issues could all be moved to v1.1. Similarly the https://github.com/orgs/DSC-iTC/projects/1/views/3[CCDB cPP +1 Issues] were all agreed to be moved to v1.1.
+
+Brian stated that the next several calls would review the SD issues (https://github.com/orgs/DSC-iTC/projects/1/views/4[CCDB SD +2 Issues] and https://github.com/orgs/DSC-iTC/projects/1/views/5[CCDB SD +1 Issues]). He has already reviewed about a third of the +2 issues and they largely seem like they can be resolved in v1.1 instead of with TDs. He will start to assign some of them for review.
+
+The call ended at 1:01pm EST.
