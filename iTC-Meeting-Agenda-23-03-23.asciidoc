@@ -1,0 +1,10 @@
+* TDs that were created previously have been https://dsc-itc.github.io/TD/tech-dec.html[published]
+* Review of asciidoc update
+** Brian made additional updates after another read-through to the Working branch
+** Brian proposes to accept the current version as the starting point for v1.1
+* Review of CCDB issues
+** Brian has reviewed all the submitted comments and provided initial decisions to be reviewed
+** Issues that needed more discussion, many issues were assigned to the group for review
+*** https://github.com/orgs/DSC-iTC/projects/1/views/9[Assigned Issues]
+** Remaining issues for the https://github.com/orgs/DSC-iTC/projects/1/views/4?filterQuery=label%3ASD+label%3A%222%2B+Priority%22++-status%3AClosed+no%3Aassignee[Supporting Document of +2]
+** Remaining issues for the https://github.com/orgs/DSC-iTC/projects/1/views/5[Supporting Document of +1]
