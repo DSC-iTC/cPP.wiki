@@ -1,5 +1,5 @@
 * Review of https://github.com/DSC-iTC/DSC-iTC.github.io/pull/6[DSC0005 TD] proposal
-* Review of https://github.com/DSC-iTC/cPP/pulls?q=is%3Apr+is%3Aopen+-milestone%3Av1.1[TD issues to asciidoc]
+* Review of https://github.com/DSC-iTC/cPP/pulls?q=is%3Apr+is%3Aopen+-milestone%3A%22v1.1+Public+Draft+1%22+[TD issues to asciidoc]
 * Review of CCDB issues (to move to v1.1)
 ** https://github.com/orgs/DSC-iTC/projects/1/views/4[CCDB SD +2]
 ** https://github.com/orgs/DSC-iTC/projects/1/views/5[CCDB SD +1]
