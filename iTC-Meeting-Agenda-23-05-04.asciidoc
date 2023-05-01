@@ -1,0 +1,4 @@
+* v1.1 Project Review
+** Open https://github.com/DSC-iTC/cPP/pulls[Pull Requests]
+** https://github.com/orgs/DSC-iTC/projects/3/views/5[editorial Issues] (27 total)
+** https://github.com/orgs/DSC-iTC/projects/3/views/[cPP Issues] to be assigned
