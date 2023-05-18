@@ -13,10 +13,6 @@ Call started at 12:02pm EDT
 * Justin Fisher
 * Jerry Myers
 
-* Stephan Mueller
-* Bob Clemons
-* Shawn Geddis
-
 == Record of Decisions
 * None
 
