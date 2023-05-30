@@ -1,0 +1,4 @@
+* v1.1 Project Review
+** Open https://github.com/DSC-iTC/cPP/pulls[Pull Requests]
+** https://github.com/orgs/DSC-iTC/projects/3/views/2[cPP Issues] to be assigned
+** https://github.com/orgs/DSC-iTC/projects/3/views/3[SD assignments] (issues that may be able to be worked on without waiting for cPP completion)
