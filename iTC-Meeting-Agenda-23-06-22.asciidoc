@@ -1,0 +1,5 @@
+* v1.1 Project Review
+** Open https://github.com/DSC-iTC/cPP/pulls[Pull Requests]
+** Any Issues that have been recently commented on/updated
+** https://github.com/orgs/DSC-iTC/projects/3/views/3[SD assignments] Review issues and assign ordering
+** https://github.com/orgs/DSC-iTC/projects/3/views/2[cPP Issues] any updated SFRs
