@@ -1,0 +1,21 @@
+== Agenda
+
+https://github.com/DSC-iTC/cPP/wiki/iTC-Meeting-Agenda-23-06-22
+
+Call started at 12:03pm EDT
+
+== Attendees
+
+* Brian Wood
+* Stephan Mueller
+
+== Record of Decisions
+* None
+
+== Action Items
+* None
+
+== Minutes
+With only Brian and Stephan on the call, we looked over some pull requests and discussed the possible changes from the Crypto WG along with the CC:2022 changes, but no work.
+
+The call ended at 12:20pm EDT.
