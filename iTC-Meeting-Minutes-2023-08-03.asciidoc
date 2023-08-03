@@ -1,0 +1,28 @@
+== Agenda
+
+https://github.com/DSC-iTC/cPP/wiki/iTC-Meeting-Agenda-23-08-03
+
+Call started at 12:04pm EDT
+
+== Attendees
+
+* Brian Wood
+* Stephan Mueller
+* Jon Rolf
+
+== Record of Decisions
+* None
+
+== Action Items
+* None
+
+== Minutes
+The call was limited as only 3 people attended.
+
+Brian laid out an overview of the plans For Stephan and Jon. He emphasized that he wanted to get the crypto wg changes incorporated soon not because he felt they were finished, but because it would be easier to see the changes in the working branch and to generate the further issues that will be needed to resolve the integration. He didn't feel that the updates coming in a few months were going to make large changes to the requirements themselves, so seeing what is there now should be good for integrating the requirements. 
+
+Brian created a new label for Hardware to group the hardware issues together. This needs to be worked on soon as the changes are likely to take some work.
+
+Brian said he would create a task list in the wiki that would hopefully provide some ordering to the project (which groupings to be worked on in what order).
+
+The call ended at 12:26pm EDT.
