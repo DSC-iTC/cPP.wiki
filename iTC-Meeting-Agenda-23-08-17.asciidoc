@@ -1,0 +1,5 @@
+* v1.1 Project Review
+** Open https://github.com/DSC-iTC/cPP/pulls[Pull Requests]
+** Review Hardware project issues
+** Any Issues that have been recently commented on/updated
+
