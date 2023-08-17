@@ -1,0 +1,35 @@
+== Agenda
+
+https://github.com/DSC-iTC/cPP/wiki/iTC-Meeting-Agenda-23-08-17
+
+Call started at 12:04pm EDT
+
+== Attendees
+
+* Brian Wood
+* Stephan Mueller
+* Bob Chapman (problems connecting)
+* Kunyan Liu
+* Bob Clemens
+* Jerry Myers
+
+== Record of Decisions
+* None
+
+== Action Items
+* None
+
+== Minutes
+The call started with a review of the most recent open issues. Brian noted that he had created one for the purposes or editorial fixing, and others were for CC:2022 review. The CC:2022 ones require review by everyone to consider if the noted extended SFRs should be replaced by the noted new SFRs from CC:2022. 
+
+Next the open pull requests were reviewed. Pull requests https://github.com/DSC-iTC/cPP/pull/141[#141] and https://github.com/DSC-iTC/cPP/pull/145[#145] were both merged on the call. Pull request https://github.com/DSC-iTC/cPP/pull/144[#144] will be reviewed by Stephan to ensure that the change will work. An edit was made to the SFR on the call based on the discussion of Brian's proposed change and his note about one vs two selections. The two selection change was thought to be better, and it was noted that if anyone comes up with a reason to need another change the iTC can issue a new TD to support the request.
+
+Brian then reviewed the https://github.com/orgs/DSC-iTC/projects/3[Project plan] with the group. He noted that out of the current 50 items in the project that almost half are related to the crypto wg SD update and so should not be counted to the total remaining as these may not be resolved until the first comment period (depending on when the wg provides the update). 
+
+In the hardware requirements, https://github.com/DSC-iTC/cPP/issues/73[#73] was suggested to look at the GCPC PP to consider how to deal with side channel attacks. The other remaining issue for hardware is proposed to be resolved by moving the text into the introduction.
+
+Other than the crypto changes, this largely leaves the CC:2022 and introduction sections remaining. Brian is pushing on the approval to merge https://github.com/DSC-iTC/cPP/pull/138[pull request #138] so it is easier to deal with the issues that this change will bring. Brian posted a PDF of these changes for easier review as a https://github.com/DSC-iTC/cPP/releases/tag/crypto-wg-draft-changes[pre-release].
+
+Bob Clemens then brought up that he would like to look for possible changes related to the automation working group. Brian said this was a good time, and to propose pull requests or issues as appropriate for any changes that were likely to be needed.
+
+The call ended at 12:51pm EDT.
