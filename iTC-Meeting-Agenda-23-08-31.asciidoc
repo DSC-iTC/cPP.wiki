@@ -1,0 +1,6 @@
+* v1.1 Project Review
+** Open https://github.com/DSC-iTC/cPP/pulls[Pull Requests]
+*** https://github.com/DSC-iTC/cPP/pull/138[Crypto catalog] urgent approval (this is blocking other changes at this point)
+** Review CC:2022 project issues for possible SFR changes https://github.com/DSC-iTC/cPP/issues/146[#146] and https://github.com/DSC-iTC/cPP/issues/147[#147]
+** Review https://github.com/DSC-iTC/cPP/issues/73[Side channel attacks]
+** Any Issues that have been recently commented on/updated
