@@ -1,0 +1,11 @@
+= v1.1 Project Review
+
+* Open https://github.com/DSC-iTC/cPP/pulls[Pull Requests]
+* Any Issues that have been recently commented on/updated
+* Specific Issues to be discussed:
+** https://github.com/DSC-iTC/cPP/issues/127[authorization vs authentication]
+** https://github.com/DSC-iTC/cPP/issues/158[definition for LTTKM and/or persistent keys]
+** https://github.com/DSC-iTC/cPP/issues/34[CCDB AU/004 - Section 2.3 TOE use cases]
+** https://github.com/DSC-iTC/cPP/issues/154[cPP SFR tracking adjustments]
+* Review https://github.com/DSC-iTC/cPP/issues/125[CC:2022 review]
+* Outline of review process and timelines
