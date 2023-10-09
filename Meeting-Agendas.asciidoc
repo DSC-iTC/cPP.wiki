@@ -1,5 +1,6 @@
 = Links to the meeting agendas
 
+* https://github.com/DSC-iTC/cPP/wiki/iTC-Meeting-Agenda-23-10-12[October 12, 2023]
 * https://github.com/DSC-iTC/cPP/wiki/iTC-Meeting-Agenda-23-09-28[September 28, 2023]
 * https://github.com/DSC-iTC/cPP/wiki/iTC-Meeting-Agenda-23-09-14[September 14, 2023]
 * https://github.com/DSC-iTC/cPP/wiki/iTC-Meeting-Agenda-23-08-31[August 31, 2023]
