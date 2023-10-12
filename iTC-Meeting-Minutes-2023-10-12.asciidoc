@@ -1,0 +1,29 @@
+== Agenda
+
+https://github.com/DSC-iTC/cPP/wiki/iTC-Meeting-Agenda-23-10-12
+
+Call started at 12:03pm EDT
+
+== Attendees
+
+* Brian Wood
+* Bob Clemens
+* Yi Mao
+* Jerry Myers
+
+== Record of Decisions
+* None
+
+== Action Items
+* None
+
+== Minutes
+The call started with a review of the proposed https://github.com/DSC-iTC/DSC-iTC.github.io/blob/master/v2/2.0PRD-1/Public_review_2.0-PRD-1.adoc[public review project plan]. This was discussed. Yi noted that some people at atsec are working on how the SD changes for CC:2022 may be done, but this would not be ready for the first draft.
+
+The call then reviewed the open Pull Requests. All the open pull requests were merged.
+
+The call then turned to open issues. Several of these issues were closed. https://github.com/DSC-iTC/cPP/issues/154[Issue #154], https://github.com/DSC-iTC/cPP/issues/127[Issue #127] and https://github.com/DSC-iTC/cPP/issues/158[Issue #158] were discussed and notes were taken in the issues. Brian will make updates based on these for publication (https://github.com/DSC-iTC/cPP/issues/127[Issue #127] may not make the release).
+
+Brian then noted that he would make one further change before the publication that would change the version and date information and to add Google to the list of contributors.
+
+The call ended at 12:59pm EDT.
