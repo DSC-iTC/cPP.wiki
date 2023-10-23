@@ -1,0 +1,8 @@
+= v2.0 Project Review
+
+* Open https://github.com/DSC-iTC/cPP/pulls[Pull Requests]
+* Any Issues that have been recently commented on/updated
+* Specific Issues to be discussed:
+** https://github.com/DSC-iTC/cPP/issues/171[BSI Comments (not from CCMB)]
+* Review https://github.com/DSC-iTC/cPP/issues/125[CC:2022 review]
+* Discuss publication and release of v2.0-PRD-1
