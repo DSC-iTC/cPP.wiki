@@ -1,0 +1,9 @@
+= v2.0 Project Review
+
+* Current status of Public Review Draft 1 comment period
+* Open https://github.com/DSC-iTC/cPP/pulls[Pull Requests]
+* Any Issues that have been recently commented on/updated
+* Specific Issues to be discussed:
+** https://github.com/DSC-iTC/cPP/issues/171[BSI Comments (not from CCMB)]
+* Review https://github.com/DSC-iTC/cPP/issues/125[CC:2022 review]
+* Discuss plans for working on next update cycle (Public Review Draft 1 Review)
