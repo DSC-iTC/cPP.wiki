@@ -1,0 +1,32 @@
+== Agenda
+
+https://github.com/DSC-iTC/cPP/wiki/iTC-Meeting-Agenda-24-01-04
+
+Call started at 12:02pm EDT
+
+== Attendees
+
+* Brian Wood
+* Jerry Myers
+* Luis Luciani
+* Bob Clemens
+* Shawn Geddis
+* Stanley Potter
+
+== Record of Decisions
+* None
+
+== Action Items
+* Everyone will review the Issues from #181 to #204 and provide feedback before the next call
+* Brian will create a proposed SFR for the online hammering issue
+
+== Minutes
+The call started with a quick recap of the review period. No comments were received during the first round of review.
+
+The call them moved on to a review of issues that were created from the BSI comments. This started at https://github.com/DSC-iTC/cPP/issues/176[Issue #176] and covered up to #186 and then #205. Several of these were closed based on the scope of the suggestion being more focused on the broader device in which the DSC would operate but not the DSC itself.
+
+Shawn asked if the intent is to consider these for the v2.0 release. Brian stated that many of these bordered between editorial and technical, but that regardless they should be reviewed at this time for inclusion (or move to later). Brian stated the review was based on the v1.0.1 or something similar, but he updated references in the issues to make sure they pointed to the correct part of the document.
+
+The action item for the iTC is to review the remaining open issues and comment before the next call.
+
+The call ended at 12:49pm EDT.
