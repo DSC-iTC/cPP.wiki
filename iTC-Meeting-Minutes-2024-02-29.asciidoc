@@ -1,0 +1,30 @@
+== Agenda
+
+https://github.com/DSC-iTC/cPP/wiki/iTC-Meeting-Agenda-24-02-29
+
+Call started at 12:02pm EST
+
+== Attendees
+
+* Brian Wood
+* Stanley Potter
+* Stephan Mueller
+* Yi Mao
+
+== Record of Decisions
+* None
+
+== Action Items
+* Everyone needs to start reviewing the SD, skipping the FCS sections
+* Brian will create updated HTML/PDF copies of the current cPP/SD (so all the latest changes) to assist with further review
+
+== Minutes
+The call started with a review of the open Pull Requests. The three open pull requests that had been approved were merged (https://github.com/DSC-iTC/cPP/pull/244[FPT_STM update], https://github.com/DSC-iTC/cPP/pull/245[FPT_MFW update] and https://github.com/DSC-iTC/cPP/pull/248[SD intro tweak]). The https://github.com/DSC-iTC/cPP/pull/250[SD FCS CKM update] pull request was then discussed. Brian stated that this was a start for the section, but that it really needed the crypto catalog updates to complete.
+
+Stan provided that the crypto catalog SFRs should be published by the end of March, and there were several additional changes (including to the SFRs being discussed). Brian stated that the issue overall is that with an unclear date for the publication of the catalog that it wasn't clear when the cPP/SD could be completed. Based on that, at least at this time, the focus for the SD will turn to the non-FCS requirements so the rest of the activities can be reviewed and edited as needed based on the latest updates to the cPP.
+
+The call then moved to recent Issues. Brian notes that https://github.com/DSC-iTC/cPP/issues/247[Foreward updates] will mainly just clarify the SD and consolidate some of the information into a single place. https://github.com/DSC-iTC/cPP/issues/249[FCS_CKM.2] was then discussed. As this was a new requirement about key distribution, it wasn't clear if this should be mandatory or selection based given the original requirement was about key establishment. Overall it was agreed that between key generation, distribution and agreement that at least one of them needs to be supported, and currently all three are mandatory. Brian said maybe a new SFR was needed to make a choice between them, but at this point it was agreed to leave them both in unless someone brings up a specific problem with having both distribution and agreement mandatory (since generation seemed likely mandatory anyway). It was agreed that a minor update to link FCS_COP.1/KeyEncap would be made to the SFR, but otherwise it would be left as is.
+
+The next call will be moved to Friday as Brian will be traveling on Thursday. The call will be at the same time.
+
+The call ended at 1:06pm EST.
