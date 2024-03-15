@@ -1,0 +1,26 @@
+== Agenda
+
+https://github.com/DSC-iTC/cPP/wiki/iTC-Meeting-Agenda-24-03-15
+
+Call started at 12:02pm EST
+
+== Attendees
+
+* Brian Wood
+* Yi Mao
+* Bob Clemens
+
+== Record of Decisions
+* None
+
+== Action Items
+* Everyone needs to start reviewing the SD, skipping the FCS sections
+
+== Minutes
+The call started with a review of https://github.com/DSC-iTC/cPP/pull/251[Change Test FCS_CKM.6]. The changes were discussed for most of the call, with the result recorded https://github.com/DSC-iTC/cPP/pull/251#issuecomment-2000040169[here]. Yi will work on updating the pull request for further review.
+
+After a quick review of the open issues (nothing had been updated since the last call), the https://github.com/orgs/DSC-iTC/projects/3[Project Plan] was reviewed. When getting to the https://github.com/orgs/DSC-iTC/projects/3/views/8[Crypto] section, it was mentioned that there are likely to be a lot of updates coming soon from the WG (covering not just the final SFRs, but also proposed changes for the EAs). Brian thought that these are likely to be wrapped into the next iteration instead of in the next few weeks, but that may trigger an additional review round (to be determined later).
+
+There was also a discussion about the ALC_FLR addition to the cPP that would make it compatible between NIAP and EUCC. Bob pointed out that the EUCC document may specify the requirement explicitly, but he thought it was something that at least ALC_FLR.1 had to be included. This will be looked into so we may be able to drop that in soon.
+
+The call ended at 1:03pm EST.
