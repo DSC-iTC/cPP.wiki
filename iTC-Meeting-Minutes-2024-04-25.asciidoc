@@ -1,0 +1,30 @@
+== Agenda
+
+https://github.com/DSC-iTC/cPP/wiki/iTC-Meeting-Agenda-24-04-25
+
+Call started at 12:02pm EDT
+
+== Attendees
+
+* Brian Wood
+* Stan Potter
+* Stephan Mueller
+* Tim McDonough
+* Yi Mao
+* Joachim Vandermissen
+* Bob Clemens
+
+== Record of Decisions
+* None
+
+== Action Items
+* Everyone needs to continue reviewing the SD, skipping the FCS sections
+
+== Minutes
+The call started with a review of the open https://github.com/DSC-iTC/cPP/pulls[Pull Requests]. Several were already approved and were quickly merged. A few that are approved have conflicts Brian will fix after the call and merge them. Several pull requests were then discussed. The discussed pull requests had notes added and were then assigned (if they weren't already) to have additional changes made before being approved and merged.
+
+After a review of the open pull requests, new issues were reviewed. Generally these were agreed that work was needed and pull requests will be made for them.
+
+Bob then provided an update on the ALC_FLR question. ND iTC updated their PP and provided all ALC_FLR SARs as optional. It was agreed that at this point no ALC_FLR would be mandated, so this approach would be used as well (Brian thought maybe he would be able to just copy that from the ND cPP adoc file). The Crypto WG is still working, but there is not a fixed date yet for publication of the requirements (except before fall, which is late).
+
+The call ended at 1:09pm EDT.
