@@ -1,0 +1,10 @@
+= v2.0 Project Review
+
+* Open https://github.com/DSC-iTC/cPP/pulls[Pull Requests]
+** https://github.com/DSC-iTC/cPP/pull/301
+** https://github.com/DSC-iTC/cPP/pull/303
+** https://github.com/DSC-iTC/cPP/pull/305
+* Issues that have been recently added/commented on/updated
+* Release of Crypto Catalog SFRs - to be integrated into next release
+* Review https://github.com/orgs/DSC-iTC/projects/3/views/1[Project Plan]
+* Discussion of release of Public Review Draft 2
