@@ -1,0 +1,6 @@
+= v2.0 Project Review
+
+* https://github.com/DSC-iTC/cPP/issues/35[Direct rationale] (this has specifically been requested by NIAP)
+* Open https://github.com/DSC-iTC/cPP/pulls[Pull Requests]
+* Issues that have been recently added/commented on/updated
+* Status of Crypto catalog update
