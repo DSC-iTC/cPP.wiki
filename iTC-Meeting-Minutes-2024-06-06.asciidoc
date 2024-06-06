@@ -1,0 +1,30 @@
+== Agenda
+
+https://github.com/DSC-iTC/cPP/wiki/iTC-Meeting-Agenda-24-06-06
+
+Call started at 12:03pm EDT
+
+== Attendees
+
+* Brian Wood
+* Stephan Mueller
+* Stan Potter
+* Joachim Vandermissen
+* Yi Mao
+
+== Record of Decisions
+* None
+
+== Action Items
+* Everyone will review the https://github.com/DSC-iTC/cPP/pull/308[Crypto v1 update] pull request
+
+== Minutes
+The call started with a review of the https://github.com/DSC-iTC/cPP/issues/35[Direct rationale] issue that had been raised by the CCDB. NIAP has stated that they are moving all their PPs in this direction and so the cPP needs to be updated as well. Stephan and Yi will work on a first pass on the update so it will be ready in time for inclusion in the Proposed Draft version.
+
+Next was a quick review of recently updated issues, but there were none since the last call (that weren't related to the crypto changes).
+
+The main topic was then a summary of the https://github.com/DSC-iTC/cPP/pull/308[Crypto v1 update] pull request. This is a very large pull request that covered all the changes in the document as one instead of smaller pieces. Brian provided an overview of the changes made and a note about variations he made compared to what was in the catalog. The changes were too large to cover well on the call, so the request was that everyone take time to review the changes and submit comments to be resolved. To help with review, Brian will create an HTML/PDF version of this to be read more easily.
+
+Yi pointed out that the cPP that was published as PRD-2 still lists the PRD-1 version and date. Brian will work on creating an update and uploading it.
+
+The call ended at 12:28pm EDT.
