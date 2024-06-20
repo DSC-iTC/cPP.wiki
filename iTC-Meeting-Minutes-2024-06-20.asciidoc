@@ -1,0 +1,31 @@
+== Agenda
+
+https://github.com/DSC-iTC/cPP/wiki/iTC-Meeting-Agenda-24-06-20
+
+Call started at 12:03pm EDT
+
+== Attendees
+
+* Brian Wood
+* Joachim Vandermissen
+* Dave Thompson
+* Yi Mao
+
+== Record of Decisions
+* None
+
+== Action Items
+* None
+
+== Minutes
+The call started with a review of the https://github.com/orgs/DSC-iTC/projects/3[v2.0 project]. It was discussed that after https://github.com/DSC-iTC/cPP/pull/308[Crypto v1 update] is merged that several of the https://github.com/orgs/DSC-iTC/projects/3/views/8[cPP open crypto issues] could be closed since they would be taken care of. There are a few other items, mainly checking dependencies and references that still need to be reviewed again, but otherwise the current set of issues are being whittled down to the crypto SD changes.
+
+The next topic was then a review of the https://github.com/DSC-iTC/cPP/pull/310[Direct Rationale] pull request. It was agreed that this was a good change. It was thought that we should add some text about the objectives for the TOE being removed, so an issue to handle this was https://github.com/DSC-iTC/cPP/issues/311[created]. The pull request was then merged.
+
+The next topic was a review of https://github.com/DSC-iTC/cPP/pull/308[Crypto v1 update]. There was some discussion about open change requests which were closed and the few remaining known edits to be made. New issues were created regarding these (https://github.com/DSC-iTC/cPP/issues/312[FCS_CKM.1/AKG] and https://github.com/DSC-iTC/cPP/issues/313[PBKDF2 question]), so the current pull requests is accepted as ready once the merge conflicts are resolved (from having accepted https://github.com/DSC-iTC/cPP/pull/310[Direct Rationale]).
+
+Brian then asked for all the pull requests that still exist to be reviewed against the new updated SFRs from the crypto and to make adjustments on the proposals so we can review and close them out.
+
+The next call will be on July 18, after the close of the current comment period.
+
+The call ended at 12:30pm EDT.
