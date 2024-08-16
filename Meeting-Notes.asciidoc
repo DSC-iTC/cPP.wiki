@@ -1,6 +1,6 @@
 = Links to the meeting notes
 
-* https://github.com/DSC-iTC/cPP/wiki/iTC-Meeting-Minutes-2024-08-16[August 16, 2024]
+* https://github.com/DSC-iTC/cPP/wiki/iTC-Meeting-Minutes-2024-08-15[August 15, 2024]
 * https://github.com/DSC-iTC/cPP/wiki/iTC-Meeting-Minutes-2024-08-02[August 2, 2024]
 * https://github.com/DSC-iTC/cPP/wiki/iTC-Meeting-Minutes-2024-07-18[July 18, 2024]
 * https://github.com/DSC-iTC/cPP/wiki/iTC-Meeting-Minutes-2024-06-20[June 20, 2024]
