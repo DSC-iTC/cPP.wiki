@@ -1,6 +1,6 @@
 == Agenda
 
-https://github.com/DSC-iTC/cPP/wiki/iTC-Meeting-Agenda-24-08-16
+https://github.com/DSC-iTC/cPP/wiki/iTC-Meeting-Agenda-24-08-15
 
 Call started at 12:02pm EDT
 
