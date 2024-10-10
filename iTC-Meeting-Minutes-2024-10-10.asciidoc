@@ -1,0 +1,33 @@
+== Agenda
+
+https://github.com/DSC-iTC/cPP/wiki/iTC-Meeting-Agenda-24-10-10
+
+Call started at 12:02pm EDT
+
+== Attendees
+
+* Brian Wood
+* Stan Potter
+* Joachim Vandermissen
+* Bob Clemens
+* Shawn Geddis
+* Yi Mao
+
+== Record of Decisions
+* None
+
+== Action Items
+* None
+
+== Minutes
+The call started with the open pull requests. Multiple of these had already been approved and these were quickly reviewed and merged on the call. Nine of these pull requests were closed on the call.
+
+https://github.com/DSC-iTC/cPP/pull/374[PR #374] was discussed based on whether the app note should contain a reference to include FCS_CKM_EXT.3. It was decided in the end that the pull request would be merged without further changes based on the discussion later in https://github.com/DSC-iTC/cPP/issues/367[Issue #367].
+
+After closing the pull requests, the open issues were discussed. https://github.com/DSC-iTC/cPP/issues/367[Issue #367] was discussed to determine how to consistently reference other SFRs that are part of the selections. Some app notes listed these as this was the way to specify which SFRs were needed. As the cPP now makes those explicit, it was agreed that the app note references can be removed.
+
+The next topic was https://github.com/DSC-iTC/cPP/issues/378[Issue #378] and formatting on the SFRs. It was agreed that some work needed to go into simplifying the conventions. This [https://github.com/DSC-iTC/cPP/issues/378#issuecomment-2405633102comment] was the summary of the convention description changes, and Joachim agreed to work on this and then updating all the SFRs to match this convention.
+
+The last topic of review was https://github.com/DSC-iTC/cPP/issues/381[Issue #381]. This is largely focused on inconsistency in the app notes usage of "should" and "must". It was agreed that some changes would be made in the Issue, but would be limited to more editorial changes based on this being the final edit before publication.
+
+The call ended at 1:21pm EDT.
