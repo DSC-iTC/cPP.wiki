@@ -1,0 +1,24 @@
+== Agenda
+
+https://github.com/DSC-iTC/cPP/wiki/iTC-Meeting-Agenda-24-10-24
+
+Call started at 12:03pm EDT
+
+== Attendees
+
+* Brian Wood
+* Bob Clemens
+* Stan Potter
+
+== Record of Decisions
+* None
+
+== Action Items
+* Brian will publish the v2.0 docs on October 28
+
+== Minutes
+The call started with the open pull requests. The only v2.0 pull request was the one to publish the last draft to the Main branch. This was approved and Brian was working on resolving the merge conflicts (that there were 2 new documents in the branch). Publication is scheduled for Monday October 28 (though the branch will be merged before then). 
+
+Brian cancelled the next call since it is right after the ICCC. The next scheduled call will be November 21.
+
+The call ended at 12:19pm EDT.
