@@ -1,0 +1,12 @@
+= v?.? Review
+
+* Status Update
+* Move to monthly meetings?
+** Conflict on the next call, so probably January 2 would be the next call anyway
+** Should we use Jan 2 as the next call cycle or wait until Jan 16 and go monthly from there?
+* Next steps
+** Possible paths:
+*** Work towards major update
+*** Work towards minor update
+*** Work towards modularization
+* Review of open https://github.com/DSC-iTC/cPP/issues[Issues]* 
