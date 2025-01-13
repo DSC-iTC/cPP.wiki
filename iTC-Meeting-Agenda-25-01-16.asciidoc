@@ -1,0 +1,4 @@
+= v?.? Review
+
+* Discussion about possible modularization (any Issues created with this topic)
+* Review of open https://github.com/DSC-iTC/cPP/issues[Issues] (depending on time)
