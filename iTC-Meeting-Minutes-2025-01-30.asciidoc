@@ -1,0 +1,21 @@
+== Agenda
+
+https://github.com/DSC-iTC/cPP/wiki/iTC-Meeting-Agenda-25-01-30
+
+Call started at 12:01pm EST
+
+== Attendees
+
+* Brian Wood
+* Bob Clemens
+
+== Record of Decisions
+* None
+
+== Action Items
+* None
+
+== Minutes
+No discussions as only two people on the call (waited until 10 after to see if anyone would show up).
+
+The call ended at 12:15pm EST.
