@@ -1,0 +1,22 @@
+== Agenda
+
+https://github.com/DSC-iTC/cPP/wiki/iTC-Meeting-Agenda-25-02-13
+
+Call started at 12:01pm EST
+
+== Attendees
+
+* Brian Wood
+* Joachim Vandermissen
+* Zachary Blum
+
+== Record of Decisions
+* None
+
+== Action Items
+* None
+
+== Minutes
+The call discussed several of the new use case proposals (comments added into those issues) as well as the new crypto catalog. The catalog will get reviewed and see whether changes are needed to the current v2.0.
+
+The call ended at 1:06pm EST.
