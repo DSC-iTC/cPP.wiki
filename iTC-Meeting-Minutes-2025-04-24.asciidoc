@@ -1,0 +1,30 @@
+== Agenda
+
+https://github.com/DSC-iTC/cPP/wiki/iTC-Meeting-Agenda-25-04-24
+
+Call started at 12:02pm EDT
+
+== Attendees
+
+* Brian Wood
+* Joachim Vandermissen
+* Stan Potter
+* Bob Clemons
+* Matt Downey
+* Alie Becker
+* Joe McDaniels
+
+== Record of Decisions
+* None
+
+== Action Items
+* None
+
+== Minutes
+The call was a discussion about the next steps to take for the DSC. 
+
+It was agreed that the next release would be targeted to match the new Crypto catalog once the EAs have been published. This has been tentatively given a v2.1 and a project was created for this (and the issues and pull requests related to that work have been assigned). As the EAs do not yet have a release date, this is not urgent, but will be worked on.
+
+The next plan is to focus on the use cases and bring them to NIAP to start discussions around creating streamlined sets of requirements that could be used for targeted use. This will be discussed on the next few calls, preferably through comments in the Issues while working to schedule some NIAP personnel to join a future call.
+
+The call ended at 12:32pm EST.
