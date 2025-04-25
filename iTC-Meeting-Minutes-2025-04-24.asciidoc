@@ -21,10 +21,12 @@ Call started at 12:02pm EDT
 * None
 
 == Minutes
-The call was a discussion about the next steps to take for the DSC. 
+The call started with a discussion on the new https://github.com/DSC-iTC/cPP/issues/426[comments submitted from NIAP]. There were a number of new issues submitted as part of their review. The majority of these issues are substantial, with only one critical one that would need to be addressed to be able to be accepted as a PP that would meet NIAP requirements. This specific issue relates to adding the ML-KEM and ML-DSA algorithms to the requirements. They will provide the information needed for this for the integration.
 
-It was agreed that the next release would be targeted to match the new Crypto catalog once the EAs have been published. This has been tentatively given a v2.1 and a project was created for this (and the issues and pull requests related to that work have been assigned). As the EAs do not yet have a release date, this is not urgent, but will be worked on.
+A key question from NIAP is how we would want to resolve the issue. Brian pointed out that we can provide both a TD, which is quick, but also that there is a rolling Interpretation branch which directly integrates all the TDs into the existing published version (enumerated in the hundredths place), and both can be quickly provided once we have the TD (or TDs ready). It was noted that some of the substantial issues may require a lot of work, and should be incorporated into a slightly broader update. Brian said he would work on creating GitHub issues for each of the comments so they could be individually tracked and handled. NIAP stated there may be further comments submitted based on more reviewers looking through the documents. Brian said they would incorporate any comments that were made.
 
-The next plan is to focus on the use cases and bring them to NIAP to start discussions around creating streamlined sets of requirements that could be used for targeted use. This will be discussed on the next few calls, preferably through comments in the Issues while working to schedule some NIAP personnel to join a future call.
+Brian then asked if there was a specific desire from NIAP for creating a smaller set of requirements based on discussions from last year. It was agreed they would look at the needs and come back at some point in the future with interested use cases that could be used to possible create such targeted requirement sets. Likely the direction would be to create sets of requirements that are grouped together that would be selection-based, and targeting a use case would bring in that set.
 
-The call ended at 12:32pm EST.
+The discussion then turned to the large number of pull requests around updated crypto pull requests that were submitted and approved. It was agreed that these would all be merged after the call into the working branch.
+
+The call ended at 12:46pm EDT.
