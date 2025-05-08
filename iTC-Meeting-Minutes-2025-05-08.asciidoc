@@ -1,0 +1,28 @@
+== Agenda
+
+https://github.com/DSC-iTC/cPP/wiki/iTC-Meeting-Agenda-25-05-08
+
+Call started at 09:32am EDT
+
+== Attendees
+
+* Brian Wood
+* Joachim Vandermissen
+* Bob Clemons
+* Stan Potter
+* Matt Downey
+
+== Record of Decisions
+* None
+
+== Action Items
+* Joachim will write a message asking about the EAs for the PQC algorithms to NIAP so they can review if the TD edits will be acceptable for now without getting into detailed testing requirements (which do not exist for any algorithms at this time)
+
+== Minutes
+The call started with a review of the open crypto pull requests. Several of these were closed. We discussed the pull request for NIAP regarding PQC. Joachim has proposed one for the TD and one for the updated 2.1. There was a question about whether we needed to include more details in the SD about how to do the testing. The PRs have this current added as additional steps within the EA outlines, matching the existing set of steps. The Crypto WG is working on this and will be converted once available, but it isn't clear if this will be needed now as part of the TD, which would make the TD quite large and also out of alignment with the rest of the SD at this time. 
+
+The call then moved to discuss https://github.com/DSC-iTC/cPP/pull/444[FPT_MFW_EXT.2/3] and the proposal to merge these SFRs together into a single one. It was agreed that this was likely a good change, but that the attestation aspects of the original requirements should not be lost. That would be reviewed before merging this pull request, whether as a new PR or part of this one if changes are needed was to be determined.
+
+The last topic was a quick review of the NIAP comments, which will be the focus of the next several calls.
+
+The call ended at 10:21am EDT.
