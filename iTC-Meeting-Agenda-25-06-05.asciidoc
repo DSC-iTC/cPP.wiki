@@ -1,0 +1,4 @@
+Reviews
+
+* Current open Pull Requests (should include pull requests for the NIAP issues)
+* Discussion of https://github.com/DSC-iTC/cPP/issues?q=is%3Aissue%20state%3Aopen%20label%3A%22Public%20Review%22%20created%3A%3E%40today-30d[NIAP comments]
