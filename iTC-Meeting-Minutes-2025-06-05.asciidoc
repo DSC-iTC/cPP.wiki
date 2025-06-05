@@ -1,0 +1,30 @@
+== Agenda
+
+https://github.com/DSC-iTC/cPP/wiki/iTC-Meeting-Agenda-25-06-05
+
+Call started at 12:02pm EDT
+
+== Attendees
+
+* Brian Wood
+* Joachim Vandermissen
+* Stan Potter
+* Brandy Winn
+* Rebecca Guthrie
+
+== Record of Decisions
+* At the next call it will be determined when to publish the PQC TD. Expected to be done after that call.
+
+== Action Items
+* None
+
+== Minutes
+The call started with a review of the open pull requests for the NIAP issues. Six of these were merged during the call as having already been approved. The biggest one of note would be https://github.com/DSC-iTC/cPP/pull/451[Remove CCMP and GCMP] which removed the SFRs covering these Wi-Fi protocols and their references. https://github.com/DSC-iTC/cPP/pull/449[NIAP comment 5] was discussed, and Brian will propose his suggested text into the PR for merging after some discussion.
+
+The call then moved on to looking at the remaining NIAP comments that are still open issues. A few of these were marked for later versions and not for immediate update.
+
+It was then discussed whether the pull requests for the PQC should be merged and how this should be handled. It was decided to merge the working branch one now, any future changes can be handled through another pull request. The decision about pushing out the TD was delayed until the next call with the idea being that we would see what further pull requests were created by then, and then evaluate whether we should just issue a 2.1 with all the current working draft changes rolled in, which would require a public review period, or just the TD and leave it alone. The likely path is publish the TD after that call.
+
+The next call was moved to June 17 at 11am EDT due to June 19th being a holiday as well as July 3 being an off day for many people.
+
+The call ended at 1:06pm EDT.
