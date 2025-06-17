@@ -1,0 +1,27 @@
+== Agenda
+
+https://github.com/DSC-iTC/cPP/wiki/iTC-Meeting-Agenda-25-06-17
+
+Call started at 11:02am EDT
+
+== Attendees
+
+* Brian Wood
+* Joachim Vandermissen
+* Stan Potter
+* Bob Clemens
+
+== Record of Decisions
+* The PQC TD will be published.
+
+== Action Items
+* Brian will create the TD for publication
+
+== Minutes
+The call focused on reviewing the open pull requests related to the NIAP changes, focused on the app note updates that had been submitted. A few of these were merged and a few others were commented for update and resubmission.
+
+The last topic of the call was about https://github.com/DSC-iTC/cPP/pull/444/files[FPT_MFW_EXT.x] and whether this should be a v2.1 or a v3.0 change. Brian said this looks more like updating the requirement do it works better, it's not really introducing new requirements or changing things, so it should be fine to do in v2.1. We will look at it after the app note updates are done.
+
+Joachim said he is also starting to look at the root of trust requirements. These may require v3, but as he is able to better formulate the updates, we will decide.
+
+The call ended at 12:01pm EDT.
