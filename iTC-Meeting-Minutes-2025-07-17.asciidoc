@@ -1,0 +1,29 @@
+== Agenda
+
+https://github.com/DSC-iTC/cPP/wiki/iTC-Meeting-Agenda-25-07-17
+
+Call started at 12:06pm EDT
+
+== Attendees
+
+* Brian Wood
+* Joachim Vandermissen
+
+== Record of Decisions
+* 
+
+== Action Items
+* Brian will create the TD for publication
+
+== Minutes
+The call focused on reviewing the open pull requests related to the NIAP changes. The few with requested changes were approved and Brian will merge them after the call.
+
+https://github.com/DSC-iTC/cPP/pull/468[App Notes 55-59] will be left for later review at this point as it is more complicated and will be reviewed again later.
+
+Joachim will create a pull request to resolve the https://github.com/DSC-iTC/cPP/issues/469[FPT_MFW_EXT.1 app note] issue that Brian raised with the required SFRs that are in the app note being moved into the SFR properly.
+
+It was agreed that largely once the current pull requests are merged that we should be able to publish the document as a Proposed Draft and put it through the approval process in time to have v2.1 published for the ICCC. This will be kicked off at the next meeting.
+
+The next call is canceled do to availability, so the next meeting will be August 14.
+
+The call ended at 12:31pm EDT.
