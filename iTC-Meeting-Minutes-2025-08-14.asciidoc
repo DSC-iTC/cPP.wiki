@@ -1,0 +1,25 @@
+== Agenda
+
+https://github.com/DSC-iTC/cPP/wiki/iTC-Meeting-Agenda-25-08-14
+
+Call started at 12:02pm EDT
+
+== Attendees
+
+* Brian Wood
+* Joachim Vandermissen
+
+== Record of Decisions
+* The working draft will be published as Proposed Draft for public review
+
+== Action Items
+* Brian will create publish the Proposed Draft
+
+== Minutes
+The call focused on reviewing the open pull requests related to the NIAP changes. The only pull request https://github.com/DSC-iTC/cPP/pull/468[App Notes 55-59] was merged as the complexity would be handed by https://github.com/DSC-iTC/cPP/pull/444[Merge FPT_MFW_EXT.2 and FPT_MFW_EXT.3] in v3, so the basic part of the pull request was sufficient.
+
+After reviewing the open v2.1 issues, only https://github.com/DSC-iTC/cPP/issues/440[NIAP #13] was still open. It was decided how to handle this in the short term, added as a comment, and Joachim would propose a change for it after the call.
+
+It was agreed that this current working branch should be published for public review as a Proposed Draft. Brian will work on that to be done by the end of the week.
+
+The call ended at 12:45pm EDT.
