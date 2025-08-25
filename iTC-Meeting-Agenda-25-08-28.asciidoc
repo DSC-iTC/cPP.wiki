@@ -1,0 +1,3 @@
+* Discuss ongoing meeting cadence
+* Discussion about component breakdown Issues
+* Discussion about USE CASEs
