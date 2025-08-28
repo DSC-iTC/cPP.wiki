@@ -1,0 +1,28 @@
+== Agenda
+
+https://github.com/DSC-iTC/cPP/wiki/iTC-Meeting-Agenda-25-08-14
+
+Call started at 12:04pm EDT
+
+== Attendees
+
+* Brian Wood
+* Bob Clemens
+* Joachim Vandermissen
+
+== Record of Decisions
+* none
+
+== Action Items
+* none
+
+== Minutes
+The call started with a discussion about the timing for the release of the 2.1, which was published earlier this week. 
+
+Bob then provided an update on the Crypto catalog. The WG goal is to have it published before the ICCC and will include PQC as well as the full EAs.
+
+The next topic was a next steps. For the time being, Joachim is working on RoT requirements and will be submitting a proposal to make these into a set of selection-based requirements.
+
+The September 25 and October 23 calls have been canceled.
+
+The call ended at 12:36pm EDT.
