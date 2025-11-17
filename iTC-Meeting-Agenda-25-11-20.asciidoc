@@ -1,0 +1,4 @@
+* Discussion on https://github.com/DSC-iTC/cPP/pull/483[v2.1 publication]
+* Review creating documents for publication
+* Update governance document
+* Any other questions on transition to new chair
